@@ -1,0 +1,82 @@
+{
+  "models": {
+    "xgboost": {
+      "model_name": "XGBoost",
+      "threshold": 0.9889,
+      "accuracy": 0.9989,
+      "precision": 1.0,
+      "recall": 0.9792,
+      "f1_score": 0.9895,
+      "roc_auc": 0.9997,
+      "pr_auc": 0.9966,
+      "confusion_matrix": [
+        [
+          1704,
+          0
+        ],
+        [
+          2,
+          94
+        ]
+      ],
+      "inference_latency_ms": 0.002,
+      "feature_importance": {
+        "amt": 0.4276043176651001,
+        "amt_log": 0.5189785957336426,
+        "distance_km": 0.02299956977367401,
+        "hour": 0.006679595913738012,
+        "day_of_week": 0.003350397339090705,
+        "is_weekend": 0.0015781886177137494,
+        "month": 0.0,
+        "age": 0.005064536817371845,
+        "city_pop": 0.006572910584509373,
+        "category_encoded": 0.00490156002342701,
+        "gender_encoded": 0.0022703015711158514
+      }
+    },
+    "random_forest": {
+      "model_name": "Random Forest",
+      "threshold": 0.6094,
+      "accuracy": 0.9994,
+      "precision": 1.0,
+      "recall": 0.9896,
+      "f1_score": 0.9948,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": [
+        [
+          1704,
+          0
+        ],
+        [
+          1,
+          95
+        ]
+      ],
+      "inference_latency_ms": 0.031,
+      "feature_importance": {
+        "amt": 0.385028868454649,
+        "amt_log": 0.3829811571364193,
+        "distance_km": 0.15122342553515014,
+        "hour": 0.06675788827586174,
+        "day_of_week": 0.002148320441488517,
+        "is_weekend": 0.00023085779378801834,
+        "month": 0.0,
+        "age": 0.004398302404289262,
+        "city_pop": 0.003363842820540147,
+        "category_encoded": 0.003149929896292613,
+        "gender_encoded": 0.0007174072415213357
+      }
+    }
+  },
+  "dataset_statistics": {
+    "total_transactions": 12000,
+    "fraud_count": 644,
+    "legitimate_count": 11356,
+    "fraud_percentage": 5.37,
+    "train_size": 8400,
+    "val_size": 1800,
+    "test_size": 1800
+  },
+  "trained_at": "2026-10-13 13:04:57"
+}
